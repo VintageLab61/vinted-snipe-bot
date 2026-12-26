@@ -1,71 +1,102 @@
-# ⚡ Vinted Snipe Bot – 0s Delay, Autobuy & eigene Filter (DACH) | VintageLab
+# Vinted Snipe Bot auf Deutsch: Funktionen und Risiko
 
-> ⚠️ **Der Bot ist kein Open-Source-Code.** Zugang gibt's über unseren **[Discord-Server](https://discord.gg/vintagelab)** – dort startest du in Minuten, kostenloser Einstieg.
+VintageLab ist eine deutschsprachige Discord-Community für Vinted-Reseller mit über 19.000 Mitgliedern. Ein Snipe-Bot schickt neue Vinted-Listings aus sieben Ländern als Nachricht in den Discord, der Preis-Check schätzt dazu, was ein Piece wert ist. Hier steht, was das kann, was kostenlos ist und welches Risiko der Bot für dein Vinted-Konto hat.
 
-![VintageLab Vinted Snipe Bot](https://www.vintagelab.org/og-image.jpg)
+**Drei Dinge vorab**
 
-**[VintageLab](https://www.vintagelab.org)** ist die **größte deutschsprachige Vinted-Reselling-Community** (14.000+ Mitglieder) mit einem **Vinted Snipe Bot**, der neue Angebote in **Echtzeit (0 Sekunden Delay)** überwacht und dich sofort auf Discord alarmiert – schneller, als du je manuell aktualisieren könntest. Ob Sneaker, Vintage-Fashion oder Nischen-Pieces: du bist vor den anderen am Deal.
+- **Die Snipe-Technik kommt von einem Drittanbieter.** Von VintageLab kommen die Community, die Filter und die Guides.
+- **Vinted erlaubt solche Tools nicht.** Die AGB verbieten nicht genehmigte Bots. Dein Vinted-Konto kann eingeschränkt oder gesperrt werden.
+- **Hier liegt kein Quellcode.** Dieses Repository enthält nur diese Beschreibung.
 
-➡️ **[Jetzt kostenlos im Discord starten](https://discord.gg/vintagelab)**
+![VintageLab: neue Vinted-Listings aus 7 Ländern im Discord](https://www.vintagelab.org/og-image.jpg)
 
-## 💎 Features
+## Was der Bot macht
 
-### 🚀 0 Sekunden Delay Monitoring
-Eigene Snipe-Engine erkennt neue Listings praktisch in Echtzeit – die guten Teile sind oft in Sekunden vergriffen, du bist als Erstes da. Monitoring rund um die Uhr in **7 Ländern**.
+- **Neue Listings im Discord:** Treffer aus Deutschland, Frankreich, Italien, den Niederlanden, Belgien, Portugal und Spanien.
+- **Fertige Feeds:** über 40 Kanäle, sortiert nach Marke und Preisklasse (Pro und Elite).
+- **Eigene Filter:** private Kanäle für deine eigenen Vinted-Suchen, zum Beispiel nach Marke, Größe und Preis (Pro und Elite).
+- **Preis prüfen am Treffer:** für über 100 Marken eine geschätzte Preisspanne, bei genug Daten dazu echte Verkäufe. Mit Pro 15 Abfragen am Tag, mit Elite ohne Tageslimit. Kein Fixpreis.
+- **AutoBuy:** Kauf per Knopf direkt aus dem Treffer (Pro und Elite). Von selbst kauft nur die Zusatzfunktion „Sniper“, und nur, wenn du sie so einstellst. Dass du ein Piece bekommst, kann dir niemand garantieren.
 
-### 🌍 7 Länder, deutschsprachig
-Deutschland, Frankreich, Italien, Niederlande, Belgien, Portugal & Spanien – mit **deutschem Support** und einer aktiven Community, die täglich Deals, Legit-Checks und Preis-Wissen teilt.
+## Was kostenlos ist
 
-➡️ **[Discord beitreten & smarter snipen](https://discord.gg/vintagelab)**
+Im Discord, ohne Zahlungsdaten:
 
-### 🎯 Eigene Filter, exakt dein Geschmack
-Filtere nach **Marke, Größe, Preis, Land und Keyword** – der Bot sucht genau das, was du willst, statt dich mit Müll zuzuspammen.
+- Community und Free-Chat
+- Bot-Vorschau mit zwei Feeds. Kaufen per Knopf geht erst mit Pro.
+- Legit-Check (echt oder fake) und Price-Check durch die Community, je 10 Fragen
+- bis zu 5 KI-Einschätzungen im Monat
+- Welcome-Guide für den Start
 
-### 🛒 Autobuy (Pro & Elite)
-Begehrte Teile, die deinen Filtern entsprechen, sichert der Bot **automatisch** für dich – kein Zögern, kein zu langsam. Perfekt für schnelle, knappe Flips.
+Auf der Website:
 
-🔥 **[Discord beitreten & Autobuy testen](https://discord.gg/vintagelab)**
+- [Vinted-Steuer-Ampel](https://www.vintagelab.org/tools/vinted-steuer-ampel): zeigt, ob du eine DAC7-Meldeschwelle erreichst (30 Verkäufe oder 2.000 €). Ohne Anmeldung.
+- [Listing-Analyzer](https://www.vintagelab.org/tools/listing-analyzer): prüft ein bestehendes Vinted-Listing. Mit kostenloser Discord-Anmeldung.
+- [Ratgeber](https://www.vintagelab.org/blog): Verkaufen, Versand, Steuern und Fakes.
 
-### 🛍️ Community-Marktplatz
-Pro- und Elite-Mitglieder verkaufen Bundles, Reseller-Lots und Einzelteile direkt an die Community.
+## Was in welchem Tarif steckt
 
-### ✅ Legit-Check & Price-Check
-Kostenloser **Echtheits-Check** und **Preis-Check** für die Community – verkauf nichts unter Wert und kein Fake aus Versehen.
+| Tarif | Was drin ist |
+|---|---|
+| **Free** | Community, Bot-Vorschau mit zwei Feeds, Legit-Check, Price-Check, Welcome-Guide |
+| **Pro** | alle über 40 Feeds, 3 private Filter-Kanäle mit je bis zu 12 Suchlinks, AutoBuy, Preis prüfen am Treffer, Preis-Listen, Marken-Guides und Echt-oder-Fake-Guides, Support im Ticket |
+| **Elite** | alles aus Pro, 12 private Filter-Kanäle mit je bis zu 20 Suchlinks, Elite-Drop-Channel, Supplier-Liste mit 20 Großhändlern, Steuer- und Shopify-Module |
 
-## 🎯 So funktioniert's
-1. **[Discord beitreten](https://discord.gg/vintagelab)** & Plan wählen
-2. **Filter setzen** (Marke, Größe, Preis, Land)
-3. **Deals snipen** – sofort-Alert, kaufen bevor's weg ist
+Free kostet nichts. Was Pro und Elite kosten, steht immer aktuell auf der [Preisseite](https://www.vintagelab.org/pricing).
 
-## 💳 Pläne
-| Plan | Preis | Was drin ist |
-|---|---|---|
-| **Free** | 0 € | Community, Public-Snipebot-Feed, Free Legit-Check, Free Price-Check, Welcome-Guide |
-| **Pro** | 14,99 €/Monat | Voller 0s-Feed, **Autobuy**, eigene Filter, Account-Pro-Guide, Marktplatz-Zugang |
-| **Elite** | 29,99 €/Monat | Alles aus Pro + KI-Bilder-Guide, monatliche Q&A-Calls, Priority-Support (4h), Elite-Drop-Channel, Gewerbe-/Steuer-/Shopify-Module |
+## Risiko für dein Vinted-Konto
 
-Jederzeit kündbar, keine versteckten Kosten.
+Die AGB von Vinted untersagen externe Software wie Bots, Scraping- und Crawling-Programme, solange Vinted sie nicht genehmigt hat. Der Bot im VintageLab-Discord hat keine solche Genehmigung. Ein Verstoß kann zur Einschränkung oder Sperre deines Kontos führen.
 
-## 🧰 Mehr als Snipen – der komplette Reseller-Stack
-- 🛒 **Snipe Bot** – Deals finden (dieses Repo)
-- 🤖 **[Kleidio](https://kleidio.com)** – KI-Listing-Generator: Foto rein → Titel, Beschreibung & richtiger DACH-Marktpreis (88 Marken) in 30 Sekunden
-- 🔎 **[Listing-Analyzer](https://www.vintagelab.org/tools/listing-analyzer)** – bestehende Vinted-Listings kostenlos optimieren
-- 📋 **[Vinted Steuer-Ampel](https://www.vintagelab.org/tools/vinted-steuer-ampel)** – DAC7-Meldeschwellen im Blick
+- **Nur mitlesen:** Du musst dein Vinted-Konto nicht verbinden. Dann hat der Bot keinen Zugriff darauf, und du kaufst selbst bei Vinted.
+- **Über den Bot kaufen:** Dafür trägst du einen Anmelde-Schlüssel (Token) deines Vinted-Kontos ein, nie dein Passwort. Den Schlüssel bekommt der Drittanbieter. Trennen kannst du die Verbindung jederzeit.
+- **Ausschließen lässt sich eine Sperre nicht.**
 
-## ❓ FAQ
-**Ist das legal?** Ja. Der Bot durchsucht öffentlich verfügbare Vinted-Angebote und benachrichtigt dich – vergleichbar mit einer Preissuchmaschine.
+Mehr dazu: [Ist ein Vinted-Bot erlaubt?](https://www.vintagelab.org/blog/vinted-bot-legal-erlaubt) und [Was zu einer Sperre führen kann](https://www.vintagelab.org/blog/vinted-account-nicht-gebannt-werden)
 
-**Wie schnell sind die Alerts?** 0 Sekunden Delay – sobald ein Artikel online geht und deinem Filter entspricht, bekommst du sofort eine Discord-Benachrichtigung.
+## So fängst du an
 
-**Was kostet es?** Kostenloser Einstieg in der Community. Pro 14,99 €/Monat, Elite 29,99 €/Monat (mit Autobuy & mehr).
+1. Dem [Discord von VintageLab](https://discord.gg/vintagelab) beitreten. Das kostet nichts.
+2. In der Vorschau echte Treffer ansehen und Fragen stellen.
+3. Danach entscheiden, ob du eigene Filter brauchst. Wenn du nur eigene Sachen verkaufst, reicht meist Free.
 
-**Welche Länder?** Vinted in 7 europäischen Ländern (DE, FR, IT, NL, BE, PT, ES), mit deutschsprachigem Support.
+## Häufige Fragen
 
-**Kann ich jederzeit kündigen?** Ja, jederzeit und ohne Kündigungsfrist – direkt über dein Dashboard.
+### Ist ein Vinted Snipe Bot erlaubt?
 
----
+Von Vinted nicht. Die AGB verbieten nicht genehmigte Bots, und dein Konto kann eingeschränkt oder gesperrt werden. Das ist eine Einordnung der AGB und keine Rechtsberatung.
 
-🎯 **Bereit, wie ein Profi zu snipen?**
-👉 **[vintagelab.org](https://www.vintagelab.org)** · **[Discord beitreten](https://discord.gg/vintagelab)**
+### Gibt es den Bot kostenlos?
 
-*Vinted Snipe Bot · Vinted Sniper Bot · Vinted Autobuy · Vinted Bot Deutschland · Snipebot · Vinted Reselling Tools DACH*
+Ja, als Vorschau mit zwei Feeds. Alle Feeds, eigene Filter und AutoBuy gibt es mit Pro oder Elite.
+
+### Ist der Bot Open Source?
+
+Nein. Die Technik gehört einem Drittanbieter, und in diesem Repository liegt kein Code. Offene Projekte findest du über die Suche auf GitHub. Das Verbot in den Vinted-AGB gilt für sie genauso.
+
+### Muss ich mein Vinted-Konto verbinden?
+
+Nein. Eine Verbindung brauchst du nur, wenn du über den Bot kaufen willst.
+
+### Kann ich jederzeit kündigen?
+
+Ja, zum Ende des bezahlten Zeitraums. Das geht im Dashboard, per E-Mail oder ohne Login unter [vintagelab.org/kuendigen](https://www.vintagelab.org/kuendigen). Verbraucher haben 14 Tage Widerrufsrecht, die Einzelheiten stehen in den [AGB](https://www.vintagelab.org/agb).
+
+### Geht das unter 18?
+
+Vinted erlaubt die Nutzung erst ab 18. Unter 18 geht es laut Vinted-AGB nur so: Ein Elternteil oder Erziehungsberechtigter legt das Konto für dich an und trägt die volle Verantwortung. Für ein Abo brauchst du unter 18 die Zustimmung deiner Eltern. Was sie wissen sollten, steht auf der [Eltern-Seite](https://www.vintagelab.org/eltern).
+
+### Gehört VintageLab zu Vinted?
+
+Nein. VintageLab ist ein unabhängiges Angebot. Vinted ist eine Marke der Vinted UAB.
+
+## In English
+
+VintageLab is a German-language Discord community for Vinted resellers with over 19,000 members. A snipe bot posts new Vinted listings from seven countries (DE, FR, IT, NL, BE, PT, ES) to Discord. The snipe technology comes from a third-party provider. VintageLab provides the community, the filters and the guides. This repository contains no source code. Vinted's terms forbid bots it has not approved, so your account can be restricted or banned. A preview with two feeds is free, current prices are on the [pricing page](https://www.vintagelab.org/pricing).
+
+## Links
+
+- Website: [vintagelab.org](https://www.vintagelab.org)
+- [Vinted Snipe Bot ausführlich erklärt](https://www.vintagelab.org/blog/vinted-snipe-bot)
+- [Kleidio](https://kleidio.com): KI-Listing-Generator, ein eigenes Produkt mit eigenen Tarifen
+- [Impressum](https://www.vintagelab.org/impressum)
